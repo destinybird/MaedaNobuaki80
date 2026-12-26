@@ -1,7 +1,7 @@
 ---
 license: MITNC
-license_name: mitnc-1.0
-license_link: https://github.com/ming-own/mitnc/blob/main/LICENSE
+license_name: mitnc-1.1
+license_link: https://github.com/the-shop/mitnc/blob/v1.1/LICENSE
 language:
   - zh
 ---
