@@ -1,5 +1,7 @@
 ---
-license: Apache License 2.0
+license: other
+license_name: MITNC-1.0
+license_link: https://github.com/ming-own/mitnc/blob/main/LICENSE
 language:
   - zh
 ---
