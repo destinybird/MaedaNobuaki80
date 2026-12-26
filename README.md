@@ -1,5 +1,5 @@
 ---
-license: other
+license: MITNC
 license_name: mitnc-1.0
 license_link: https://github.com/ming-own/mitnc/blob/main/LICENSE
 language:
